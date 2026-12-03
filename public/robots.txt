@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://colorlab-kalbo.vercel.app/sitemap.xml
